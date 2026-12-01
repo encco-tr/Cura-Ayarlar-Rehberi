@@ -29,7 +29,7 @@ Item {
 			height: parent.height
 			width: parent.width
 			leftPadding: searchIcon.width + UM.Theme.getSize("default_margin").width * 2
-			placeholderText: catalog.i18nc("@label:textbox", "Search settings")
+			placeholderText: "Ayarlarda ara..."
 			font.italic: true
 
 			UM.ColorImage {

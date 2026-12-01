@@ -1,152 +1,152 @@
 {
-	"name": "Settings Guide",
+	"name": "Ayarlar Rehberi (TR)",
 	"version": 2,
 	"inherits": "fdmprinter",
 	"metadata": {
 		"type": "machine",
-		"author": "Ghostkeeper",
-		"manufacturer": "Ghostkeeper",
+		"author": "Encco TR (Orijinal: Ghostkeeper)",
+		"manufacturer": "Encco TR",
 		"visible": false,
 		"position": 0
 	},
 	"settings": {
 		"troubleshooting": {
-			"label": "Troubleshooting",
+			"label": "Sorun Giderme",
 			"type": "category",
-			"description": "Various ways in which a print could fail and how to remedy them using Cura settings.",
+			"description": "3D baskılarda en sık yaşanan hatalar ve Cura ayarlarıyla pratik çözümleri.",
 			"icon": "warning",
 			"children": {
 				"aliasing": {
-					"label": "Aliasing",
-					"description": "Limited stepper resolution is producing a jagged pattern in straight walls.",
+					"label": "Merdivenlenme / Tırtıklı Duvar",
+					"description": "Düz veya hafif eğimli duvarlarda basamak şeklinde tırtıklar oluşuyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"bed_adhesion_problems": {
-					"label": "Bed Adhesion Problems",
-					"description": "The print got loose from the build plate while the print was still going on.",
+					"label": "Tablaya Yapışma Sorunları",
+					"description": "Parça baskı sırasında tabladan kopuyor veya kalkıyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"blobs": {
-					"label": "Blobs",
-					"description": "Small specs on the walls.",
+					"label": "Yüzeyde Topak ve Sivilce İzleri",
+					"description": "Duvar yüzeyinde küçük plastik noktacıkları ve şişkinlikler oluşuyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"elephants_foot": {
-					"label": "Elephant's Foot",
-					"description": "The bottom layer(s) of the print is a bit wider than the rest.",
+					"label": "Fil Ayağı (Alt Kenar Taşması)",
+					"description": "Baskının en alt ilk katmanları dışa doğru şişip genişliyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"layer_shift": {
-					"label": "Layer Shift",
-					"description": "Layers are not properly stacked on top of each other.",
+					"label": "Katman Kayması",
+					"description": "Üst katmanlar alt katmanların tam hizasında değil, yana kayık basılıyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"layer_splitting": {
-					"label": "Layer Splitting",
-					"description": "Layers don't stick to each other and split open.",
+					"label": "Katman Ayrılması / Çatlama",
+					"description": "Katmanlar birbirine iyi yapışmıyor ve arada yarıklar açılıyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"missing_parts": {
-					"label": "Missing Parts",
-					"description": "Some parts of the model are missing from the final print.",
+					"label": "Baskıda Eksik Parçalar",
+					"description": "Modeldeki bazı ince duvarlar veya detaylar dilimlemede kayboluyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"overextrusion": {
-					"label": "Overextrusion",
-					"description": "Too much material is being extruded, causing the surface to become irregular and rough.",
+					"label": "Fazla Filament Akışı",
+					"description": "Gereğinden fazla plastik basıldığı için yüzey kaba ve taşmış çıkıyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"pillowing": {
-					"label": "Pillowing",
-					"description": "The top side is showing bulges or holes in between the infill lines.",
+					"label": "Üst Yüzeyde Kabarma / Delikler",
+					"description": "Üst yüzeyde dolgu çizgilerinin arasında kabarcık veya boşluklar kalıyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"ringing": {
-					"label": "Ringing",
-					"description": "There is a ripple effect on flat surfaces next to small details.",
+					"label": "Dalgalanma ve Hayalet İzler",
+					"description": "Keskin köşe veya deliklerin yanında yankı gibi titreşim izleri görünüyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"sagging": {
-					"label": "Sagging",
-					"description": "Overhanging areas droop down.",
+					"label": "Sarkma (Havada Kalan Kenarlar)",
+					"description": "Eğimli ve desteksiz kısımlar aşağı doğru sarkıyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"scarring": {
-					"label": "Scarring",
-					"description": "There are visible lines on the top or bottom side that don't belong to the top/bottom pattern.",
+					"label": "Üst Yüzeyde Çizik İzleri",
+					"description": "Nozul geçerken üst veya alt yüzeyi çizip iz bırakıyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"seam": {
-					"label": "Seam",
-					"description": "A surface defect where the contour is started and closed.",
+					"label": "Dikiş İzi (Katman Birleşim Çizgisi)",
+					"description": "Duvar çizgisinin başlayıp bittiği noktada dikey bir iz oluşuyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"stringing": {
-					"label": "Stringing",
-					"description": "There are strings of plastic in places where the nozzle travels from one place to another.",
+					"label": "İpliklenme (Örümcek Ağı)",
+					"description": "Parçalar arasındaki boşluklarda ince plastik teller kalıyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"topography": {
-					"label": "Topography",
-					"description": "The borders between the layers are visible on the top or bottom side.",
+					"label": "Eğimli Üstte Merdiven İzleri",
+					"description": "Kavisli/kubbeli üst yüzeylerde katman basamakları belirgin görünüyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"underextrusion": {
-					"label": "Underextrusion",
-					"description": "The printer is not extrusing enough material to make a strong, solid object.",
+					"label": "Eksik Filament Akışı",
+					"description": "Yeterli plastik gelmediği için katmanlarda boşluklar ve zayıflık oluşuyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"unfinished_print": {
-					"label": "Unfinished Print",
-					"description": "The print is only partly completed.",
+					"label": "Yarım Kalan Baskı",
+					"description": "Baskı tamamlanmadan duruyor veya üst kısmı eksik kalıyor.",
 					"type": "str",
 					"default_value": ""
 				},
 				"warping": {
-					"label": "Warping",
-					"description": "The print curls up due to shrinkage when it cools down.",
+					"label": "Köşe Kalkması (Çarpılma)",
+					"description": "Parça soğurken çekme yapıp köşelerden tabladan havaya kalkıyor.",
 					"type": "str",
 					"default_value": ""
 				}
 			}
 		},
 		"about": {
-			"label": "About",
+			"label": "Hakkında",
 			"type": "category",
-			"description": "About this plug-in",
+			"description": "Bu eklenti hakkında bilgiler ve tercihler.",
 			"icon": "info",
 			"children": {
 				"glossary": {
-					"label": "Glossary",
-					"description": "Terminology used by Cura.",
+					"label": "3D Baskı Terimler Sözlüğü",
+					"description": "Cura ve 3D baskıda sık geçen terimlerin sade açıklamaları.",
 					"type": "str",
 					"default_value": ""
 				},
 				"preferences": {
-					"label": "Preferences",
-					"description": "Adjust the behaviour of this plug-in.",
+					"label": "Tercihler",
+					"description": "Eklentinin görünüm ve çalışma ayarları.",
 					"type": "str",
 					"default_value": ""
 				},
 				"contributors": {
-					"label": "Contributors",
-					"description": "Everyone that helped in creating this plug-in.",
+					"label": "Katkıda Bulunanlar",
+					"description": "Bu rehberin hazırlanmasında emeği geçenler.",
 					"type": "str",
 					"default_value": ""
 				}

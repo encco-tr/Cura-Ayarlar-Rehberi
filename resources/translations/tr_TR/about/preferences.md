@@ -1,11 +1,10 @@
-[//]: # (Do not translate checkbox labels!)
-Ayarlar Rehberi Tercihleri
+Tercihler
 ====
-Buradan eklentinin nasıl çalışacağını ayarlayabilirsin. Aşağıdaki kutucukların yazıları eklentinin çalışması için İngilizce kalmak zorunda:
+Buradan Ayarlar Rehberi (TR) eklentisinin çalışma şeklini kolayca değiştirebilirsin:
 
 [ ] Show articles in setting tooltips (requires restart)
 [ ] Window always in front
 
 Dil Seçimi
 ----
-Herhangi bir açıklamanın sağ üst köşesindeki dünya/harf simgesine tıklayarak dili Türkçe veya İngilizce yapabilirsin.
+Herhangi bir açıklamanın sağ üst köşesindeki dil simgesine tıklayarak Türkçe ve İngilizce arasında geçiş yapabilirsin.

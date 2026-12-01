@@ -346,7 +346,7 @@ class CuraSettingsGuide(Extension, QObject):
 				markdown_str = self.definition_container.getProperty(article_id, "label") + "\n====\n"
 				markdown_str += "*" + self.definition_container.getProperty(article_id, "description") + "*"  # Use the setting description as fallback.
 			else:
-				markdown_str = "There is no article on this topic."
+				markdown_str = "Bu ayar için henüz açıklama makalesi bulunmuyor."
 
 		# Store this unparsed for later.
 		if language not in self.articles_source:
@@ -380,7 +380,8 @@ class CuraSettingsGuide(Extension, QObject):
 								parts.append(["rich_text", rich_text])
 						else:  # if index2 == 1:
 							preference_key = "settings_guide_tr/" + urllib.parse.quote_plus(part_between_checkboxes).lower()
-							parts.append(["checkbox", preference_key, part_between_checkboxes])
+							cb_tr = {"Show articles in setting tooltips (requires restart)": "Ayarların üzerine gelince Türkçe açıklamaları göster (Cura yeniden başlatılır)", "Window always in front": "Rehber penceresini her zaman üstte tut"}.get(part_between_checkboxes, part_between_checkboxes)
+							parts.append(["checkbox", preference_key, cb_tr])
 			elif index % 3 == 1:
 				image_description = mistune.markdown(part_between_images)
 			else:  # if index % 3 == 2:

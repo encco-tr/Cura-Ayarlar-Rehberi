@@ -17,7 +17,7 @@ MouseArea {
 	ToolTip.visible: containsMouse
 	ToolTip.delay: 500
 	ToolTip.timeout: 5000
-	ToolTip.text: qsTr("Translations are available.")
+	ToolTip.text: "Dil seçimi (Türkçe / English)"
 
 	UM.RecolorImage {
 		color: UM.Theme.getColor("text")

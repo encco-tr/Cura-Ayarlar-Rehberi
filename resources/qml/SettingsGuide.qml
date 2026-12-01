@@ -13,7 +13,7 @@ import Cura 1.0 as Cura
 
 Window {
 	id: settingsGuideBase
-	title: catalog.i18nc("@title", "Cura Settings Guide") + " (" + manager.pluginVersion + ")"
+	title: "Cura Ayarlar Rehberi (TR)" + " (" + manager.pluginVersion + ")"
 
 	modality: UM.Preferences.getValue("settings_guide_tr/window+always+in+front") ? Qt.ApplicationModal : Qt.NonModal
 	Connections {
